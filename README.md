@@ -1,5 +1,7 @@
 # TranscriptLab for Claude
 
+![TranscriptLab — turn any video into useful text](assets/claude-hero-1280x800.png)
+
 Turn YouTube videos and audio or video files into searchable, exportable transcripts without
 leaving Claude. This plugin connects Claude to the [TranscriptLab](https://transcriptlab.dev) MCP
 server and adds a skill that routes each request to the right tool.
@@ -85,10 +87,16 @@ OAuth with dynamic client registration.
 
 ## Credits and limits
 
-Transcripts are metered in credits, and a first delivery of a transcript may use one. Searching a
-transcript you already have, checking a job, listing your library and checking usage do not
-deliver new transcripts. When you run out of credits or reach a monthly limit, Claude tells you
-and stops instead of retrying. Plans are on [transcriptlab.dev](https://transcriptlab.dev).
+Guests can pull three YouTube captions a month on
+[transcriptlab.dev](https://transcriptlab.dev) without an account. A free TranscriptLab account
+includes 25 one-time credits. Starter is $6.99/month for 1,000 monthly credits, and a $7.99
+one-time credit pack adds 1,000 credits.
+
+A first delivery of a transcript variant may use one credit; later deliveries of that same variant
+are free. Searching a transcript you already have, checking a job, listing your library and
+checking usage do not deliver new transcripts. When you run out of credits or reach a monthly
+limit, Claude tells you and stops instead of retrying. Details are on
+[transcriptlab.dev](https://transcriptlab.dev/#pricing).
 
 ## Privacy and data
 
