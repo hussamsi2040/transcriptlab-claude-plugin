@@ -1,7 +1,7 @@
 {
   "name": "transcriptlab",
-  "version": "0.1.0",
-  "description": "Turn YouTube videos and audio or video files into searchable, exportable transcripts.",
+  "version": "1.0.0",
+  "description": "Turn YouTube videos and audio or video files into searchable, exportable transcripts with timestamps.",
   "author": {
     "name": "TranscriptLab"
   },
